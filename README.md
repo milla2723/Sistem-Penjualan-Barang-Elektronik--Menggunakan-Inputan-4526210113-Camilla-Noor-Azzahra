@@ -81,6 +81,3 @@ type struk.txt
 
 ```
 
-*(Catatan: Sesuaikan nama file `SistemPenjualanElektronik.cpp` di bagian **Run Project** dengan nama file `.cpp` yang ada di repositori GitHub kamu).*
-
-```
